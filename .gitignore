@@ -1,0 +1,11 @@
+data/*.dta
+data/*.csv
+data/processed/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
